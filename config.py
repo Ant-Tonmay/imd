@@ -1,0 +1,3 @@
+VERSION = "1.0"
+TAB = 4
+MIN_PANE = 10
